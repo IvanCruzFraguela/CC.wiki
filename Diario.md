@@ -1,0 +1,11 @@
+*22/01/2015:*
+**Problema de Clase, FicheroCS y NameSpace.**
+Una clase se escribirá en un FicheroCS y pertenece a un NameSpace. El namespace hay que abrirlo antes de escribir la clase pero no necesariamente se cierra después lo mismo pasa con el FicheroCS. El NameSpace se puede escribir en varios ficheros y un fichero puede tener varios NameSpace. Lo que quiero escribir realmente son clases.
+Una posible solución chapucera puede ser abrir y cerrar el namespace cada vez que se crea una clase.
+Se me ocurre otra mejor. La clase no se escribe en el fichero hasta que se “genera” por lo tanto un namespace pordrá saber por fichero qué clases tiene dentro. Con eso lo que se crearían serían “namespaces a escribir” que habría que ir almacenando y escribir al final en cada fichero que toque.
+
+*22/01/15: *
+**Problema de los TList o contenedores que escriban en el contenido quien los contiene.**
+Habrá muchos objetos que contendrán otros objetos. Se podría solucionar fácilmente con un TList, pero para la mayoría estaría bien que el objeto contenido supiese quien lo contiene. En patrones sería un composite pero realmente la clase contenida no tiene porqué contener a otras del mismo tipo.
+También habrá que tener en cuenta que habrá clases contenidas en dos tipos de contenedores. Ejemplo: Clase, contenida en FicheroCS y en NameSpace.
+Con generación de código, cuando funcione , será más fácil este tipo de cosas. Aún no sé cómo pero será más fácil resolverlas.
