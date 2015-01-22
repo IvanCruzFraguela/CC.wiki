@@ -7,6 +7,8 @@ Una clase se escribirá en un FicheroCS y pertenece a un NameSpace. El namespace
 Una posible solución chapucera puede ser abrir y cerrar el namespace cada vez que se crea una clase.
 Se me ocurre otra mejor. La clase no se escribe en el fichero hasta que se “genera” por lo tanto un namespace pordrá saber por fichero qué clases tiene dentro. Con eso lo que se crearían serían “namespaces a escribir” que habría que ir almacenando y escribir al final en cada fichero que toque.
 
+Se me ocurre también el problema de las clases "partial" que estarán en dos, o más ficheros.
+
 *22/01/15:*
 
 **Problema de los TList o contenedores que escriban en el contenido quien los contiene.**
