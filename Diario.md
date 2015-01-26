@@ -4,9 +4,13 @@
 *26/01/2015:*
 
 **Contenidos en Clase**
+
 Hay una serie de cosas que se pueden contener en una clase:
+
 Constructors,Destructors,Constants,Fields,Methods,Properties,Indexers,Operators,Events,Delegates,Classes,Interfaces,Structs.
+
 Evidentemente va a pasar mucho tiempo antes de necesitar todas pero ya habría que tener en cuenta que las podrá haber. Especialmente relevante me parece el que una clase pueda estar contenida dentro de otra.
+
 Tocará hacer un interfaz.
 
 *22/01/2015:*
