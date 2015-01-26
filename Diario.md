@@ -1,4 +1,11 @@
+*26/01/2015:*
+
+**Problema de los Tipos de Datos a considerar**
+Tipos de datos, y el problema surge con cómo almacenar el tipo a devolver en un Método de una Clase, pueden ser, entre otros: Tipos de Datos básicos, Clases generadas por el programa, Clases o Estructuras de .net o librerías de terceros.
+¿Qué hacer con esto? La solución sencilla es almacenarlo como cadenas de texto y generar lo que se encuentre allí pero lo ideal sería tener todo "Controlado" y por tanto predefinido.
+
 <code>Nota:</code>
+
 <code>No consigo apuntar todo. Ya se han creado descendientes de fichero, namespace, clase, etc.
 
 *26/01/2015:*
