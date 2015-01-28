@@ -1,3 +1,9 @@
+*28/01/2015:*
+
+**Problema de los Tipos de Datos a considerar. Solución**
+
+Ya está en vías de solución. Hay un interfaz que provee un "Nombre" al tipo de dato. De momento parece que es lo único que hace falta. Se creó una Clase para alojar clases que contengan los tipos de datos básicos. También Espacios de Nombres de Librería. Uno de los problemas que vamos a tener es el de las librerías de .net que se usen. Tengo el problema de DateTime. No es un dato básico pero casi. No es una clase, es una estructura. A ver cómo creo ese tipo de cosas.
+
 *26/01/2015:*
 
 **Problema de los Tipos de Datos a considerar**
