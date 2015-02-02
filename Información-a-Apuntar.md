@@ -1,6 +1,6 @@
 Dentro de un espacio de nombres (namespace), se pueden declarar uno o varios de los siguientes tipos:
 
-    otro espacio de nombres, class, interface, struct, enum, delegate
+Otro espacio de nombres, class, interface, struct, enum, delegate
 
 Dentro de una clase:
 
