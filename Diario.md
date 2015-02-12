@@ -1,3 +1,12 @@
+*12/02/2015:*
+
+**Clases de librería. ¿Cómo vamos a hacer con todas esas clases que ya están en el sistema incluyendo sus namespaces**
+
+El problema surge con MessageBox.Show. Se plantea: 
+``//new StaticCall("MessageBox","Show","Hola");
+El tema es que eso se debería convertir en algún tipo de clase y llamada a método pero... ¿Cómo hacerlo? Habría que tener creadas todas las clases, clases estáticas, métodos, propiedades etc de todo. Y deberías ir por ahí dado que será el final del camino. Otro camino, quedarte con las cadenas y generar eso será un atraso al final.
+
+
 *28/01/2015:*
 
 **Problema de los Tipos de Datos a considerar. Solución**
