@@ -1,6 +1,6 @@
 *12/02/2015:*
 
-**Clases de librería. ¿Cómo vamos a hacer con todas esas clases que ya están en el sistema incluyendo sus namespaces**
+**Clases de librería. ¿Cómo vamos a hacer con todas esas clases que ya están en el sistema al incluir sus namespaces?**
 
 El problema surge con MessageBox.Show. Se plantea: 
 ``//new StaticCall("MessageBox","Show","Hola");
